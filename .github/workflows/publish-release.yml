@@ -1,0 +1,71 @@
+name: Publish Public Release
+
+on:
+  push:
+    branches:
+      - 'staging/**'
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout staging branch
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Publish Release, Update latest.json on main, and Cleanup Staging Branch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          STAGING_BRANCH: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+
+          if [ ! -f release_meta.json ]; then
+            echo "::error::release_meta.json tidak ditemukan di branch staging."
+            exit 1
+          fi
+
+          TAG_NAME=$(jq -r '.tag_name' release_meta.json)
+          RELEASE_TITLE=$(jq -r '.title' release_meta.json)
+          APK_NAME=$(jq -r '.apk_name' release_meta.json)
+          jq -r '.changelog' release_meta.json > /tmp/release_notes.md
+
+          if [ ! -f "$APK_NAME" ]; then
+            echo "::error::File APK $APK_NAME tidak ditemukan di branch staging."
+            exit 1
+          fi
+
+          # Salin APK dan metadata ke /tmp sebelum pindah ke main
+          cp "$APK_NAME" "/tmp/${APK_NAME}"
+          cp release_meta.json /tmp/latest.json
+
+          # 1. Perbarui latest.json di branch main
+          git config user.name "My Quran Release Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout main
+          cp /tmp/latest.json latest.json
+          git add latest.json
+          git diff --cached --quiet || git commit -m "release: My Quran ${TAG_NAME}"
+          git push origin main
+
+          # 2. Terbitkan atau perbarui GitHub Release publik + lampirkan APK bertanda tangan
+          if gh release view "${TAG_NAME}" -R "${GITHUB_REPOSITORY}" >/dev/null 2>&1; then
+            gh release edit "${TAG_NAME}" -R "${GITHUB_REPOSITORY}" \
+              --title "${RELEASE_TITLE}" \
+              --notes-file /tmp/release_notes.md
+            gh release upload "${TAG_NAME}" "/tmp/${APK_NAME}" -R "${GITHUB_REPOSITORY}" --clobber
+          else
+            gh release create "${TAG_NAME}" "/tmp/${APK_NAME}" \
+              -R "${GITHUB_REPOSITORY}" \
+              --target main \
+              --title "${RELEASE_TITLE}" \
+              --notes-file /tmp/release_notes.md
+          fi
+
+          # 3. Hapus branch staging sementara agar repositori tetap bersih & ringan
+          gh api -X DELETE "repos/${GITHUB_REPOSITORY}/git/refs/heads/${STAGING_BRANCH}" || true
+          echo "Rilis publik ${TAG_NAME} berhasil diterbitkan beserta ${APK_NAME}."
