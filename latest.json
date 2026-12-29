@@ -1,10 +1,10 @@
 {
-  "tag_name": "v1.4.1",
-  "version": "1.4.1",
-  "title": "My Quran v1.4.1",
-  "changelog": "## Yang Baru di My Quran v1.4.1\n\n- **Tombol Volume HP untuk Azan & Tarhim**: Sekarang tombol Volume Atas dan Volume Bawah HP bisa langsung mengecilkan atau membesarkan suara azan maupun tarhim saat sedang berbunyi (termasuk di layar kunci, latar belakang, dan saat Tes Putar) tanpa menghentikan atau mengulang audio. Setelah selesai, tombol volume otomatis kembali untuk suara qori/qoriah.\n- **Tarhim Saat Imsak**: Ditambahkan suara Tarhim Subuh (Syekh Mahmud Khalil Al-Hushary) untuk pengingat waktu Imsak dengan pilihan Mati, Notifikasi saja, dan Tarhim. Dilengkapi Tes Putar, Berhenti, Uji Tarhim 2 Menit, layar kunci ramah TalkBack, serta otomatis berhenti saat azan Subuh berkumandang.\n- **Tombol Lihat Log Pembaruan**: Kini tersedia di Pengaturan → Tentang Aplikasi untuk melihat riwayat pembaruan My Quran dari versi terbaru hingga versi awal secara rapi dan ramah TalkBack.",
-  "apk_name": "MyQuran-v1.4.1.apk",
-  "apk_size": 42094543,
-  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.4.1/MyQuran-v1.4.1.apk",
-  "published_at": "2026-12-29T09:59:02.006274+00:00"
+  "tag_name": "v1.4.2",
+  "version": "1.4.2",
+  "title": "My Quran v1.4.2",
+  "changelog": "## Yang Baru di My Quran v1.4.2\n\n- **Kalender Hijriah Real-Time Kemenag RI**: Sekarang terhubung langsung ke portal resmi SIHAT Ditjen Bimas Islam Kementerian Agama RI untuk menyinkronkan Kalender Hijriah Indonesia resmi (termasuk pembaruan hasil sidang isbat) dengan penyimpanan offline lokal.\n- **Pergantian Tanggal Hijriah Otomatis Setelah Maghrib**: Memperbaiki bug tanggal Hijriah yang tidak berganti di malam hari. Sekarang tanggal Hijriah otomatis maju satu hari tepat saat masuk waktu Maghrib dan tetap stabil saat melewati pukul 00:00 tengah malam.\n- **Perbaikan Tambahan Jadwal Sholat**: Tanggal otomatis maju saat layar dibiarkan terbuka melewati tengah malam dan hitung mundur menuju Imsak setelah Isya kini memakai jadwal Imsak esok hari secara akurat.",
+  "apk_name": "MyQuran-v1.4.2.apk",
+  "apk_size": 42113591,
+  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.4.2/MyQuran-v1.4.2.apk",
+  "published_at": "2026-12-29T15:33:32.329523+00:00"
 }
