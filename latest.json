@@ -1,10 +1,10 @@
 {
-  "tag_name": "v1.5.0",
-  "version": "1.5.0",
-  "title": "My Quran v1.5.0",
-  "changelog": "## Yang Baru di My Quran v1.5.0\n\n- Pengaturan jadwal sholat sekarang lebih lengkap, tanggal Hijriah diperbaiki mengikuti Kemenag dan bisa disesuaikan, ada pilihan ganti tanggal setelah Maghrib, volume azan, dan matikan pengingat Zuhur hari Jumat.\n- Halaman Jadwal Sholat kini lebih rapi dengan tanggal Hijriah dan Masehi dalam satu baris, status waktu sholat, ejaan resmi Kemenag (Zuhur, Asar, Magrib, Isya), penanda waktu berikutnya yang jelas, serta tombol pengingat ramah TalkBack di tiap waktu sholat.",
-  "apk_name": "MyQuran-v1.5.0.apk",
-  "apk_size": 42159383,
-  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.5.0/MyQuran-v1.5.0.apk",
-  "published_at": "2026-12-29T16:22:43.884613+00:00"
+  "tag_name": "v1.6.0",
+  "version": "1.6.0",
+  "title": "My Quran v1.6.0",
+  "changelog": "### Apa yang Baru di My Quran v1.6.0\\n\\n- Bacaan sekarang tetap berbunyi saat keluar aplikasi, otomatis lanjut ke surah berikutnya, dan cukup ketuk ayat untuk langsung memutarnya.\\n- **Putar di Latar Belakang**: Notifikasi pemutaran di layar kunci & panel notifikasi dengan tombol Ayat sebelumnya, Jeda/Lanjutkan, Ayat berikutnya, Berhenti, dukungan headset Bluetooth, jeda sementara saat telepon masuk, dan berhenti otomatis saat azan/tarhim.\\n- **Otomatis Lanjut ke Surah Berikutnya**: Lanjut mulus ke ayat 1 surah berikutnya (termasuk saat layar terkunci), menghormati mode Ulang Ayat & Ulang Surah, berhenti sopan di akhir An-Nas ayat 6 (atau ulang dari Al-Fatihah jika diaktifkan), dan pesan sopan bila surah berikutnya belum diunduh & offline.\\n- **Ketuk Ayat Langsung Putar**: Ketuk ayat untuk langsung memutar, menjeda, melanjutkan, atau berpindah ayat tanpa audio dobel; tombol Menu ayat / tekan lama tetap menyediakan Bookmark, Salin, Bagikan, Tafsir, dan Setor Hafalan; seluruh elemen ramah TalkBack.",
+  "apk_name": "MyQuran-v1.6.0.apk",
+  "apk_size": 42195035,
+  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.6.0/MyQuran-v1.6.0.apk",
+  "published_at": "2026-12-29T17:52:09.950865+00:00"
 }
