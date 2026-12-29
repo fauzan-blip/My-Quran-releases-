@@ -1,10 +1,10 @@
 {
-  "tag_name": "v1.4.0",
-  "version": "1.4.0",
-  "title": "My Quran v1.4.0",
-  "changelog": "Pembaruan My Quran v1.4.0:\n• Katalog baru berisi 47 Qori pilihan terurut A–Z (Murattal, Mujawwad, Muallim, dan Warsh) tanpa memperbesar ukuran aplikasi.\n• Halaman Pilih Qori baru dengan kolom pencarian cepat (cukup ketik sebagian nama seperti alafasy, mishary, minshawi, atau sudais).\n• 5 filter praktis: Semua, Favorit, Qori, Qori'ah, dan Terakhir Dipakai (menyimpan otomatis 5 qori terakhir serta daftar favorit secara permanen).\n• Tombol Preview contoh suara (Al-Fatihah ayat 1) langsung di setiap baris qori tanpa mengubah qori yang sedang aktif.\n• Aksesibilitas TalkBack lengkap: label 1 fokus per baris qori, tombol preview & favorit terpisah dengan jelas, dan urutan geser logis.\n• Kelola memori audio offline per qori di Audio Manager beserta perkiraan ukuran unduhan dan pesan sopan saat internet tidak aktif.",
-  "apk_name": "MyQuran-v1.4.0.apk",
-  "apk_size": 40453438,
-  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.4.0/MyQuran-v1.4.0.apk",
-  "published_at": "2026-12-29T08:44:07.589136+00:00"
+  "tag_name": "v1.4.1",
+  "version": "1.4.1",
+  "title": "My Quran v1.4.1",
+  "changelog": "## Yang Baru di My Quran v1.4.1\n\n- **Tombol Volume HP untuk Azan & Tarhim**: Sekarang tombol Volume Atas dan Volume Bawah HP bisa langsung mengecilkan atau membesarkan suara azan maupun tarhim saat sedang berbunyi (termasuk di layar kunci, latar belakang, dan saat Tes Putar) tanpa menghentikan atau mengulang audio. Setelah selesai, tombol volume otomatis kembali untuk suara qori/qoriah.\n- **Tarhim Saat Imsak**: Ditambahkan suara Tarhim Subuh (Syekh Mahmud Khalil Al-Hushary) untuk pengingat waktu Imsak dengan pilihan Mati, Notifikasi saja, dan Tarhim. Dilengkapi Tes Putar, Berhenti, Uji Tarhim 2 Menit, layar kunci ramah TalkBack, serta otomatis berhenti saat azan Subuh berkumandang.\n- **Tombol Lihat Log Pembaruan**: Kini tersedia di Pengaturan → Tentang Aplikasi untuk melihat riwayat pembaruan My Quran dari versi terbaru hingga versi awal secara rapi dan ramah TalkBack.",
+  "apk_name": "MyQuran-v1.4.1.apk",
+  "apk_size": 42094543,
+  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.4.1/MyQuran-v1.4.1.apk",
+  "published_at": "2026-12-29T09:59:02.006274+00:00"
 }
