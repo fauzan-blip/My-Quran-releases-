@@ -1,10 +1,10 @@
 {
-  "tag_name": "v1.2.1",
-  "version": "1.2.1",
-  "title": "My Quran v1.2.1",
-  "changelog": "## Apa yang Baru di My Quran v1.2.1\n\n- **Aksesibilitas TalkBack Menyeluruh di Semua Halaman**: Seluruh tombol, menu, tab, daftar surah, daftar juz, bookmark, ayat Al-Qur'an, hafalan, pencarian, jadwal sholat, pengaturan azan, dan semua halaman pengaturan bertingkat kini terbaca utuh dengan 1 fokus jelas tanpa tombol tanpa nama.\n- **Bebas Fokus Hiasan**: Latar belakang, pola geometri, kaligrafi dekoratif, ikon di dalam tombol, garis pembatas, ornamen nomor surah, dan indikator progres hiasan disembunyikan dari TalkBack tanpa mengubah tampilan visual bagi pengguna awas.\n- **Navigasi & Status Kontrol Lebih Nyaman**: Urutan geser TalkBack rapi dari atas ke bawah, status terpilih/aktif pada tab, switch, pilihan, dan slider terbaca jelas, fokus popup/dialog berpindah rapi, mode sembunyi ayat terbaca dengan petunjuk menampilkan, serta seluruh area sentuh minimal 48dp.\n\n## Pemasangan APK\n- Pengguna **My Quran v1.2.0** dapat langsung memperbarui dari dalam aplikasi (lewat dialog pembaruan otomatis atau **Pengaturan → Tentang Aplikasi → Periksa Pembaruan**) tanpa perlu menghapus aplikasi sebelumnya.\n",
-  "apk_name": "MyQuran-v1.2.1.apk",
-  "apk_size": 23414178,
-  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.2.1/MyQuran-v1.2.1.apk",
-  "published_at": "2026-12-29T02:56:03.470050+00:00"
+  "tag_name": "v1.3.0",
+  "version": "1.3.0",
+  "title": "My Quran v1.3.0",
+  "changelog": "Pembaruan My Quran v1.3.0:\n• Azan bawaan 5 waktu salat (Subuh, Dzuhur, Ashar, Maghrib, dan Isya) dengan suara jernih, stereo, dan volume seimbang (-16 LUFS tanpa pecah).\n• Azan berbunyi otomatis tepat pada waktunya meskipun aplikasi ditutup, HP terkunci, atau layar mati, serta tetap aktif setelah HP restart.\n• Halaman azan layar kunci sederhana dengan nama salat, jam salat, dan tombol Berhenti yang besar serta ramah TalkBack.\n• Audio Qori otomatis berhenti saat azan mulai berkumandang sehingga suara tidak bertabrakan.\n• Pengaturan per waktu salat lengkap: Mati, Notifikasi saja, Azan bawaan MyQuran, Pilih MP3 dari Penyimpanan, tombol Tes Putar, Berhenti, dan Uji Alarm 2 Menit Lagi.\n• Imsak, Terbit, dan Dhuha hanya memakai notifikasi (tanpa azan penuh).\n• Permintaan izin Notifikasi & Alarm Tepat Waktu yang sopan disertai jalur cepat ke Pengaturan HP.",
+  "apk_name": "MyQuran-v1.3.0.apk",
+  "apk_size": 40411921,
+  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.3.0/MyQuran-v1.3.0.apk",
+  "published_at": "2026-12-29T05:32:55.702891+00:00"
 }
