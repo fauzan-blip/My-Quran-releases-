@@ -1,10 +1,10 @@
 {
-  "tag_name": "v1.4.2",
-  "version": "1.4.2",
-  "title": "My Quran v1.4.2",
-  "changelog": "## Yang Baru di My Quran v1.4.2\n\n- **Kalender Hijriah Real-Time Kemenag RI**: Sekarang terhubung langsung ke portal resmi SIHAT Ditjen Bimas Islam Kementerian Agama RI untuk menyinkronkan Kalender Hijriah Indonesia resmi (termasuk pembaruan hasil sidang isbat) dengan penyimpanan offline lokal.\n- **Pergantian Tanggal Hijriah Otomatis Setelah Maghrib**: Memperbaiki bug tanggal Hijriah yang tidak berganti di malam hari. Sekarang tanggal Hijriah otomatis maju satu hari tepat saat masuk waktu Maghrib dan tetap stabil saat melewati pukul 00:00 tengah malam.\n- **Perbaikan Tambahan Jadwal Sholat**: Tanggal otomatis maju saat layar dibiarkan terbuka melewati tengah malam dan hitung mundur menuju Imsak setelah Isya kini memakai jadwal Imsak esok hari secara akurat.",
-  "apk_name": "MyQuran-v1.4.2.apk",
-  "apk_size": 42113591,
-  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.4.2/MyQuran-v1.4.2.apk",
-  "published_at": "2026-12-29T15:33:32.329523+00:00"
+  "tag_name": "v1.5.0",
+  "version": "1.5.0",
+  "title": "My Quran v1.5.0",
+  "changelog": "## Yang Baru di My Quran v1.5.0\n\n- Pengaturan jadwal sholat sekarang lebih lengkap, tanggal Hijriah diperbaiki mengikuti Kemenag dan bisa disesuaikan, ada pilihan ganti tanggal setelah Maghrib, volume azan, dan matikan pengingat Zuhur hari Jumat.\n- Halaman Jadwal Sholat kini lebih rapi dengan tanggal Hijriah dan Masehi dalam satu baris, status waktu sholat, ejaan resmi Kemenag (Zuhur, Asar, Magrib, Isya), penanda waktu berikutnya yang jelas, serta tombol pengingat ramah TalkBack di tiap waktu sholat.",
+  "apk_name": "MyQuran-v1.5.0.apk",
+  "apk_size": 42159383,
+  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.5.0/MyQuran-v1.5.0.apk",
+  "published_at": "2026-12-29T16:22:43.884613+00:00"
 }
