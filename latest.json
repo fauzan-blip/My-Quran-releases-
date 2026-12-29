@@ -1,10 +1,10 @@
 {
-  "tag_name": "v1.6.0",
-  "version": "1.6.0",
-  "title": "My Quran v1.6.0",
-  "changelog": "### Apa yang Baru di My Quran v1.6.0\\n\\n- Bacaan sekarang tetap berbunyi saat keluar aplikasi, otomatis lanjut ke surah berikutnya, dan cukup ketuk ayat untuk langsung memutarnya.\\n- **Putar di Latar Belakang**: Notifikasi pemutaran di layar kunci & panel notifikasi dengan tombol Ayat sebelumnya, Jeda/Lanjutkan, Ayat berikutnya, Berhenti, dukungan headset Bluetooth, jeda sementara saat telepon masuk, dan berhenti otomatis saat azan/tarhim.\\n- **Otomatis Lanjut ke Surah Berikutnya**: Lanjut mulus ke ayat 1 surah berikutnya (termasuk saat layar terkunci), menghormati mode Ulang Ayat & Ulang Surah, berhenti sopan di akhir An-Nas ayat 6 (atau ulang dari Al-Fatihah jika diaktifkan), dan pesan sopan bila surah berikutnya belum diunduh & offline.\\n- **Ketuk Ayat Langsung Putar**: Ketuk ayat untuk langsung memutar, menjeda, melanjutkan, atau berpindah ayat tanpa audio dobel; tombol Menu ayat / tekan lama tetap menyediakan Bookmark, Salin, Bagikan, Tafsir, dan Setor Hafalan; seluruh elemen ramah TalkBack.",
-  "apk_name": "MyQuran-v1.6.0.apk",
-  "apk_size": 42195035,
-  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.6.0/MyQuran-v1.6.0.apk",
-  "published_at": "2026-12-29T17:52:09.950865+00:00"
+  "tag_name": "v1.6.1",
+  "version": "1.6.1",
+  "title": "My Quran v1.6.1",
+  "changelog": "### Apa yang Baru di My Quran v1.6.1\n\n- Sekarang Anda bisa memilih azan berbunyi lewat volume alarm, media, nada dering, atau notifikasi di Pengaturan Azan.\n- **Aliran Volume Azan** berlaku seragam untuk azan 5 waktu otomatis, tarhim Imsak, dan Tes Putar, dengan nilai bawaan **Volume Alarm** agar azan tetap berbunyi saat HP mode senyap.\n- Tombol volume fisik HP otomatis mengikuti aliran volume yang dipilih saat azan/tarhim berbunyi, lalu kembali mengatur volume media bacaan qori setelah selesai.\n- Dilengkapi tombol Tes Putar langsung di halaman pilihan, keterangan sopan mode senyap untuk Volume Nada Dering & Volume Notifikasi, serta aksesibilitas TalkBack yang jelas.",
+  "apk_name": "MyQuran-v1.6.1.apk",
+  "apk_size": 42207291,
+  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.6.1/MyQuran-v1.6.1.apk",
+  "published_at": "2026-12-29T19:19:36.107924+00:00"
 }
