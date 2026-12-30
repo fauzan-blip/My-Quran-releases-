@@ -1,10 +1,10 @@
 {
-  "tag_name": "v1.6.1",
-  "version": "1.6.1",
-  "title": "My Quran v1.6.1",
-  "changelog": "### Apa yang Baru di My Quran v1.6.1\n\n- Sekarang Anda bisa memilih azan berbunyi lewat volume alarm, media, nada dering, atau notifikasi di Pengaturan Azan.\n- **Aliran Volume Azan** berlaku seragam untuk azan 5 waktu otomatis, tarhim Imsak, dan Tes Putar, dengan nilai bawaan **Volume Alarm** agar azan tetap berbunyi saat HP mode senyap.\n- Tombol volume fisik HP otomatis mengikuti aliran volume yang dipilih saat azan/tarhim berbunyi, lalu kembali mengatur volume media bacaan qori setelah selesai.\n- Dilengkapi tombol Tes Putar langsung di halaman pilihan, keterangan sopan mode senyap untuk Volume Nada Dering & Volume Notifikasi, serta aksesibilitas TalkBack yang jelas.",
-  "apk_name": "MyQuran-v1.6.1.apk",
-  "apk_size": 42207291,
-  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.6.1/MyQuran-v1.6.1.apk",
-  "published_at": "2026-12-29T19:19:36.107924+00:00"
+  "tag_name": "v1.6.2",
+  "version": "1.6.2",
+  "title": "My Quran v1.6.2",
+  "changelog": "### Apa yang Baru di My Quran v1.6.2\n\n- Sekarang bisa membaca dan mendengarkan Al-Qur'an per halaman mushaf 1 sampai 604, cukup bilang \"Putar halaman tiga\" lewat perintah suara.\n- **Mode Per Halaman Mushaf Madinah (604 Halaman)**: pemilih permanen **Per Surah / Per Halaman**, teks per ayat ramah TalkBack, judul surah & basmalah di tengah halaman, tombol **Lompat ke Halaman**, ketuk ayat langsung putar, auto-scroll, dan **Terakhir Baca** menyimpan nomor halaman.\n- **Pemutaran Per Halaman**: pengaturan **Setelah Halaman Selesai** (*Lanjut Halaman Berikutnya Otomatis* atau *Berhenti di Akhir Halaman*), **Ulang Halaman**, berhenti sopan di halaman 604 & saat luring, serta pemutaran di latar belakang dan layar terkunci.\n- **Perintah Suara Halaman**: memahami angka dan kata bilangan Indonesia 1 sampai 604 (*Putar halaman tiga*, *Buka halaman lima puluh*, *Halaman berikutnya/sebelumnya*, *Ulangi halaman ini*, *Berhenti di akhir halaman*, *Lanjut terus halamannya*, *Halaman berapa ini*) lengkap dengan jawaban suara.",
+  "apk_name": "MyQuran-v1.6.2.apk",
+  "apk_size": 42325999,
+  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.6.2/MyQuran-v1.6.2.apk",
+  "published_at": "2026-12-30T11:05:59.276073+00:00"
 }
