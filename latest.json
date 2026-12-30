@@ -1,10 +1,10 @@
 {
-  "tag_name": "v1.6.2",
-  "version": "1.6.2",
-  "title": "My Quran v1.6.2",
-  "changelog": "### Apa yang Baru di My Quran v1.6.2\n\n- Sekarang bisa membaca dan mendengarkan Al-Qur'an per halaman mushaf 1 sampai 604, cukup bilang \"Putar halaman tiga\" lewat perintah suara.\n- **Mode Per Halaman Mushaf Madinah (604 Halaman)**: pemilih permanen **Per Surah / Per Halaman**, teks per ayat ramah TalkBack, judul surah & basmalah di tengah halaman, tombol **Lompat ke Halaman**, ketuk ayat langsung putar, auto-scroll, dan **Terakhir Baca** menyimpan nomor halaman.\n- **Pemutaran Per Halaman**: pengaturan **Setelah Halaman Selesai** (*Lanjut Halaman Berikutnya Otomatis* atau *Berhenti di Akhir Halaman*), **Ulang Halaman**, berhenti sopan di halaman 604 & saat luring, serta pemutaran di latar belakang dan layar terkunci.\n- **Perintah Suara Halaman**: memahami angka dan kata bilangan Indonesia 1 sampai 604 (*Putar halaman tiga*, *Buka halaman lima puluh*, *Halaman berikutnya/sebelumnya*, *Ulangi halaman ini*, *Berhenti di akhir halaman*, *Lanjut terus halamannya*, *Halaman berapa ini*) lengkap dengan jawaban suara.",
-  "apk_name": "MyQuran-v1.6.2.apk",
-  "apk_size": 42325999,
-  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.6.2/MyQuran-v1.6.2.apk",
-  "published_at": "2026-12-30T11:05:59.276073+00:00"
+  "tag_name": "v1.6.3",
+  "version": "1.6.3",
+  "title": "My Quran v1.6.3",
+  "changelog": "### Apa yang Baru di My Quran v1.6.3\n\n- Di mode halaman sekarang ada tombol **Lanjut ke Halaman Berikutnya**, matikan jika hanya ingin mendengarkan 1 halaman saja.\n- Sakelar selalu terlihat tepat di bawah tombol **Putar Halaman Ini** dengan keterangan yang berubah seketika dan tersimpan permanen.\n- Saat sakelar dimatikan, pemutaran berhenti sopan di ayat terakhir halaman dengan keterangan selesai dan tombol berubah menjadi **Putar Lagi Halaman Ini**.\n- Sakelar dapat diubah kapan saja termasuk saat audio berbunyi, sinkron penuh dengan perintah suara (*Berhenti di akhir halaman* / *Lanjut terus halamannya*), serta ramah TalkBack dalam 1 fokus utuh.",
+  "apk_name": "MyQuran-v1.6.3.apk",
+  "apk_size": 42330971,
+  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.6.3/MyQuran-v1.6.3.apk",
+  "published_at": "2026-12-30T12:35:53.003401+00:00"
 }
