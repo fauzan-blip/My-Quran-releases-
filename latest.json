@@ -1,10 +1,10 @@
 {
-  "tag_name": "v1.6.3",
-  "version": "1.6.3",
-  "title": "My Quran v1.6.3",
-  "changelog": "### Apa yang Baru di My Quran v1.6.3\n\n- Di mode halaman sekarang ada tombol **Lanjut ke Halaman Berikutnya**, matikan jika hanya ingin mendengarkan 1 halaman saja.\n- Sakelar selalu terlihat tepat di bawah tombol **Putar Halaman Ini** dengan keterangan yang berubah seketika dan tersimpan permanen.\n- Saat sakelar dimatikan, pemutaran berhenti sopan di ayat terakhir halaman dengan keterangan selesai dan tombol berubah menjadi **Putar Lagi Halaman Ini**.\n- Sakelar dapat diubah kapan saja termasuk saat audio berbunyi, sinkron penuh dengan perintah suara (*Berhenti di akhir halaman* / *Lanjut terus halamannya*), serta ramah TalkBack dalam 1 fokus utuh.",
-  "apk_name": "MyQuran-v1.6.3.apk",
-  "apk_size": 42330971,
-  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.6.3/MyQuran-v1.6.3.apk",
-  "published_at": "2026-12-30T12:35:53.003401+00:00"
+  "tag_name": "v1.6.4",
+  "version": "1.6.4",
+  "title": "My Quran v1.6.4",
+  "changelog": "### Apa yang Baru di My Quran v1.6.4\n\n- Pilihan qori bertambah banyak menjadi **83 qori internasional per ayat** (+36 qori baru lengkap 114 surah), sekarang ada **Ahmad Al-Nufais**, **Syekh Bandar Balila**, **Idris Abkar**, **Ra'ad Al-Kurdi**, **Khalid Al-Jalil**, **Badr Al-Turki**, **Mustafa Ismail**, dan puluhan qori internasional terkenal lainnya. Cari qori kesukaanmu di Pengaturan.\n- Daftar qori dilengkapi **Qori Favorit** di urutan teratas, asal negara qori, kolom pencarian cepat (*balila*, *nufais*, dll.), dan tombol **Contoh Suara** (Al-Fatihah ayat 1–7) tanpa mengganti qori aktif.\n- Ganti qori di tengah pemutaran langsung beralih pada ayat yang sama (baik di mode surah maupun mode per halaman) tanpa kembali ke awal surah dan tanpa dua suara bersamaan, serta dukungan penuh unduhan offline terpisah per qori dan TalkBack.",
+  "apk_name": "MyQuran-v1.6.4.apk",
+  "apk_size": 42357167,
+  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.6.4/MyQuran-v1.6.4.apk",
+  "published_at": "2026-12-31T02:27:43.055044+00:00"
 }
