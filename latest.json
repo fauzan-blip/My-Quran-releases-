@@ -1,10 +1,10 @@
 {
-  "tag_name": "v1.7.0",
-  "version": "1.7.0",
-  "title": "My Quran v1.7.0 — Menu Doa & Fiqih Shalat Tahap 1",
-  "changelog": "Sekarang ada menu Doa dan Fiqih Shalat, berisi doa harian, dzikir pagi dan petang, tata cara wudhu dan shalat lengkap beserta bacaannya, bisa dicari dan dibuka tanpa internet.\n\n### Apa yang baru di v1.7.0:\n- **Menu Doa (93 doa & dzikir shahih, 100% offline)** dalam 6 kategori: Doa Harian, Dzikir Pagi dan Petang (dengan filter Pagi/Petang), Doa Setelah Shalat, Doa dari Al-Qur'an, Doa untuk Orang Tua dan Keluarga, serta Doa Kesembuhan dan Kesulitan. Lengkap dengan teks Arab berharakat, bacaan latin, arti bahasa Indonesia, sumber hadis/ayat, favorit, salin, bagikan, dan pencarian.\n- **Menu Fiqih Shalat Tahap 1 (20 materi Mazhab Syafi'i, 100% offline)** dalam 5 kategori: Bersuci, Dasar Shalat, Tata Cara Shalat (13 langkah lengkap), Shalat Sunnah, serta Sujud Sahwi, Tilawah, dan Syukur. Dilengkapi catatan perbedaan pendapat secara santun.\n- **Perintah Suara & Aksesibilitas TalkBack**: mendukung *Buka doa*, *Buka doa [nama doa]*, *Buka dzikir pagi/petang*, *Buka fiqih shalat*, dan *Cara [wudhu/tayamum/sujud sahwi]* dengan urutan fokus TalkBack yang rapi.",
-  "apk_name": "MyQuran-v1.7.0.apk",
-  "apk_size": 42450716,
-  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.7.0/MyQuran-v1.7.0.apk",
-  "published_at": "2027-01-02T11:57:47.712617+00:00"
+  "tag_name": "v1.8.0",
+  "version": "1.8.0",
+  "title": "My Quran v1.8.0 — Mode Terjemahan Audio Bahasa Indonesia",
+  "changelog": "Sekarang arti ayat bisa didengarkan dalam bahasa Indonesia. Pilih Arab lalu terjemahan atau terjemahan saja di halaman pemutaran.\n\n### Yang Baru di v1.8.0\n- **3 Mode Dengar Langsung di Halaman Pemutaran (Per Surah & Per Halaman)**: *Arab saja*, *Arab lalu terjemahan*, dan *Terjemahan saja* — tersimpan permanen dan bisa diganti kapan saja di tengah pemutaran tanpa dobel suara.\n- **Sumber Suara Terjemahan**: Menggunakan suara HP (*Android Text-to-Speech Bahasa Indonesia*) yang 100% cocok dengan teks terjemahan Kemenag RI 2019 untuk seluruh 114 surah / 6.236 ayat dan berjalan tanpa internet.\n- **Pengaturan Suara Terjemahan Lengkap**: Pilih suara bahasa Indonesia yang tersedia, tombol *Contoh Suara Terjemahan*, pengatur kecepatan terpisah dari qori, dan *Jeda sebelum terjemahan* (bawaan 1 detik), serta panduan sopan bila bahasa Indonesia belum terpasang di HP.\n- **Dukungan Layar Terkunci, Notifikasi & Azan**: Pemutaran terjemahan tetap berjalan di latar belakang/layar terkunci dengan keterangan *Sedang memutar terjemahan • Suara HP* di notifikasi, serta berhenti otomatis saat azan.\n- **Perintah Suara Baru**: *Putar dengan terjemahan*, *Putar terjemahan saja*, *Putar Arab saja*, dan *Dengarkan arti [nama surah] ayat [nomor]*.\n- **Aksesibilitas TalkBack & Sorotan**: 1 fokus utuh per tombol/pilihan mode dengar, dan sorotan visual berpindah dari teks Arab ke teks terjemahan saat arti sedang dibacakan.",
+  "apk_name": "MyQuran-v1.8.0.apk",
+  "apk_size": 42498772,
+  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.8.0/MyQuran-v1.8.0.apk",
+  "published_at": "2027-01-02T15:34:25.599922+00:00"
 }
