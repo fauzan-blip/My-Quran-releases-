@@ -1,10 +1,10 @@
 {
-  "tag_name": "v1.6.4",
-  "version": "1.6.4",
-  "title": "My Quran v1.6.4",
-  "changelog": "### Apa yang Baru di My Quran v1.6.4\n\n- Pilihan qori bertambah banyak menjadi **83 qori internasional per ayat** (+36 qori baru lengkap 114 surah), sekarang ada **Ahmad Al-Nufais**, **Syekh Bandar Balila**, **Idris Abkar**, **Ra'ad Al-Kurdi**, **Khalid Al-Jalil**, **Badr Al-Turki**, **Mustafa Ismail**, dan puluhan qori internasional terkenal lainnya. Cari qori kesukaanmu di Pengaturan.\n- Daftar qori dilengkapi **Qori Favorit** di urutan teratas, asal negara qori, kolom pencarian cepat (*balila*, *nufais*, dll.), dan tombol **Contoh Suara** (Al-Fatihah ayat 1–7) tanpa mengganti qori aktif.\n- Ganti qori di tengah pemutaran langsung beralih pada ayat yang sama (baik di mode surah maupun mode per halaman) tanpa kembali ke awal surah dan tanpa dua suara bersamaan, serta dukungan penuh unduhan offline terpisah per qori dan TalkBack.",
-  "apk_name": "MyQuran-v1.6.4.apk",
-  "apk_size": 42357167,
-  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.6.4/MyQuran-v1.6.4.apk",
-  "published_at": "2026-12-31T02:27:43.055044+00:00"
+  "tag_name": "v1.7.0",
+  "version": "1.7.0",
+  "title": "My Quran v1.7.0 — Menu Doa & Fiqih Shalat Tahap 1",
+  "changelog": "Sekarang ada menu Doa dan Fiqih Shalat, berisi doa harian, dzikir pagi dan petang, tata cara wudhu dan shalat lengkap beserta bacaannya, bisa dicari dan dibuka tanpa internet.\n\n### Apa yang baru di v1.7.0:\n- **Menu Doa (93 doa & dzikir shahih, 100% offline)** dalam 6 kategori: Doa Harian, Dzikir Pagi dan Petang (dengan filter Pagi/Petang), Doa Setelah Shalat, Doa dari Al-Qur'an, Doa untuk Orang Tua dan Keluarga, serta Doa Kesembuhan dan Kesulitan. Lengkap dengan teks Arab berharakat, bacaan latin, arti bahasa Indonesia, sumber hadis/ayat, favorit, salin, bagikan, dan pencarian.\n- **Menu Fiqih Shalat Tahap 1 (20 materi Mazhab Syafi'i, 100% offline)** dalam 5 kategori: Bersuci, Dasar Shalat, Tata Cara Shalat (13 langkah lengkap), Shalat Sunnah, serta Sujud Sahwi, Tilawah, dan Syukur. Dilengkapi catatan perbedaan pendapat secara santun.\n- **Perintah Suara & Aksesibilitas TalkBack**: mendukung *Buka doa*, *Buka doa [nama doa]*, *Buka dzikir pagi/petang*, *Buka fiqih shalat*, dan *Cara [wudhu/tayamum/sujud sahwi]* dengan urutan fokus TalkBack yang rapi.",
+  "apk_name": "MyQuran-v1.7.0.apk",
+  "apk_size": 42450716,
+  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.7.0/MyQuran-v1.7.0.apk",
+  "published_at": "2027-01-02T11:57:47.712617+00:00"
 }
