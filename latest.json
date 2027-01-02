@@ -1,10 +1,10 @@
 {
-  "tag_name": "v1.8.0",
-  "version": "1.8.0",
-  "title": "My Quran v1.8.0 — Mode Terjemahan Audio Bahasa Indonesia",
-  "changelog": "Sekarang arti ayat bisa didengarkan dalam bahasa Indonesia. Pilih Arab lalu terjemahan atau terjemahan saja di halaman pemutaran.\n\n### Yang Baru di v1.8.0\n- **3 Mode Dengar Langsung di Halaman Pemutaran (Per Surah & Per Halaman)**: *Arab saja*, *Arab lalu terjemahan*, dan *Terjemahan saja* — tersimpan permanen dan bisa diganti kapan saja di tengah pemutaran tanpa dobel suara.\n- **Sumber Suara Terjemahan**: Menggunakan suara HP (*Android Text-to-Speech Bahasa Indonesia*) yang 100% cocok dengan teks terjemahan Kemenag RI 2019 untuk seluruh 114 surah / 6.236 ayat dan berjalan tanpa internet.\n- **Pengaturan Suara Terjemahan Lengkap**: Pilih suara bahasa Indonesia yang tersedia, tombol *Contoh Suara Terjemahan*, pengatur kecepatan terpisah dari qori, dan *Jeda sebelum terjemahan* (bawaan 1 detik), serta panduan sopan bila bahasa Indonesia belum terpasang di HP.\n- **Dukungan Layar Terkunci, Notifikasi & Azan**: Pemutaran terjemahan tetap berjalan di latar belakang/layar terkunci dengan keterangan *Sedang memutar terjemahan • Suara HP* di notifikasi, serta berhenti otomatis saat azan.\n- **Perintah Suara Baru**: *Putar dengan terjemahan*, *Putar terjemahan saja*, *Putar Arab saja*, dan *Dengarkan arti [nama surah] ayat [nomor]*.\n- **Aksesibilitas TalkBack & Sorotan**: 1 fokus utuh per tombol/pilihan mode dengar, dan sorotan visual berpindah dari teks Arab ke teks terjemahan saat arti sedang dibacakan.",
-  "apk_name": "MyQuran-v1.8.0.apk",
-  "apk_size": 42498772,
-  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.8.0/MyQuran-v1.8.0.apk",
-  "published_at": "2027-01-02T15:34:25.599922+00:00"
+  "tag_name": "v1.8.1",
+  "version": "1.8.1",
+  "title": "My Quran v1.8.1 — Pilihan Mesin & Suara Text-to-Speech Terjemahan Audio",
+  "changelog": "Pengaturan Terjemahan Audio sekarang memindai semua mesin suara (text-to-speech) di HP beserta daftar suaranya, dilengkapi tombol Contoh Suara per pilihan, keterangan offline/butuh internet, pengatur tinggi suara, dan tombol Kembalikan ke Suara Bawaan.\n\n### Yang Baru di v1.8.1\n- **Pemindaian Semua Mesin Text-to-Speech di HP**: Menampilkan semua mesin TTS yang terpasang dengan nama mudah dikenali (mis. *Google Text-to-Speech*, *Samsung Text-to-Speech*) beserta keterangan *Bawaan HP*.\n- **Daftar Pilihan Suara Lengkap**: Suara *Bahasa Indonesia* ditampilkan paling atas, disusul bahasa lain dengan keterangan bahasanya, label *Bisa tanpa internet* / *Butuh internet*, nama ramah pengguna (*Suara Indonesia 1*, *Suara Indonesia 2*, dst.), dan tombol **Contoh** di setiap pilihan suara yang membacakan arti Al-Fatihah ayat 1 dan otomatis berhenti saat pindah pilihan atau keluar halaman.\n- **Penanganan Masalah yang Sopan & Aman**: Otomatis kembali ke mesin bawaan HP jika mesin yang pernah dipilih dihapus, otomatis memilih suara Indonesia lain jika suara hilang, pesan jelas jika suara *butuh internet* diputar offline, pesan + tombol pengaturan TTS HP jika mesin belum punya suara bahasa Indonesia, serta penggantian mesin di tengah pemutaran tanpa dua suara bertumpuk.\n- **Pengaturan Tambahan & Performa**: Kecepatan bicara dan **Tinggi suara (pitch)** terjemahan terpisah dari qori, tombol **Kembalikan ke Suara Bawaan**, pemindaian hanya saat Pengaturan dibuka (tidak memperlambat buka aplikasi), halaman pemutaran tetap bersih, dan 1 fokus TalkBack utuh per pilihan.",
+  "apk_name": "MyQuran-v1.8.1.apk",
+  "apk_size": 42533304,
+  "apk_url": "https://github.com/fauzan-blip/My-Quran-releases-/releases/download/v1.8.1/MyQuran-v1.8.1.apk",
+  "published_at": "2027-01-02T16:47:06.209267+00:00"
 }
